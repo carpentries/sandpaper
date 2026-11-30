@@ -22,7 +22,8 @@ a single string hash that changes whenever:
 
 - Any file inside the active snippet directories changes
 
-- The `base_snippets` or `custom_snippets` keys in config.yaml change
-  (because `get_lesson_customization()` re-reads config.yaml)
+- The `workbench_base_customization` or
+  `workbench_overlay_customization` keys in config.yaml change (because
+  `get_lesson_customization()` re-reads config.yaml)
 
 Returns `NULL` when snippets are not configured.

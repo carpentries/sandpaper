@@ -37,7 +37,7 @@
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
       <img src="../logo.png" class="logo" alt=""><h1>Compute a combined hash over all active snippet config and snippet files</h1>
-      <small class="dont-index">Source: <a href="https://github.com/carpentries/sandpaper/blob/0.21.2/R/utils-snippets.R" class="external-link"><code>R/utils-snippets.R</code></a></small>
+      <small class="dont-index">Source: <a href="https://github.com/carpentries/sandpaper/blob/main/R/utils-snippets.R" class="external-link"><code>R/utils-snippets.R</code></a></small>
       <div class="d-none name"><code>get_snippets_hash.Rd</code></div>
     </div>
 
@@ -62,7 +62,7 @@
     <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
     <p>a single string hash that changes whenever:</p><ul><li><p>The active base or custom snippets config YAML changes</p></li>
 <li><p>Any file inside the active snippet directories changes</p></li>
-<li><p>The <code>base_snippets</code> or <code>custom_snippets</code> keys in config.yaml change
+<li><p>The <code>workbench_base_customization</code> or <code>workbench_overlay_customization</code> keys in config.yaml change
 (because <code>get_lesson_customization()</code> re-reads config.yaml)</p></li>
 </ul><p>Returns <code>NULL</code> when snippets are not configured.</p>
     </div>

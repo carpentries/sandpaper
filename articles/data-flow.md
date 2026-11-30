@@ -350,7 +350,7 @@ lsn <- create_lesson(tempfile(), name = "An Example Lesson",
   rstudio = TRUE, open = FALSE, rmd = FALSE)
 # add a new episode
 create_episode_md(title = "First Example", add = TRUE, path = lsn, open = FALSE)
-## /tmp/Rtmpj4JxG7/file2fa97aedaf2d/episodes/first-example.md
+## /tmp/RtmpjELldf/file2fc014797df2/episodes/first-example.md
 ```
 
 Within {sandpaper}, there are environments that contain metadata related
@@ -412,12 +412,12 @@ system.time(validate_lesson(lsn))
 ## ── Validating Fenced Divs ──────────────────────────────────────────────
 ## ── Validating Internal Links and Images ────────────────────────────────
 ##    user  system elapsed 
-##   0.514   0.020   0.535
+##   0.524   0.010   0.535
 system.time(validate_lesson(lsn))
 ## ── Validating Fenced Divs ──────────────────────────────────────────────
 ## ── Validating Internal Links and Images ────────────────────────────────
 ##    user  system elapsed 
-##   0.098   0.002   0.100
+##   0.090   0.003   0.094
 ```
 
 The
@@ -487,7 +487,7 @@ print(snd$.store$get())
 ##     load_built: function () 
 ##     n_problems: active binding
 ##     overview: FALSE
-##     path: /tmp/Rtmpj4JxG7/file2fa97aedaf2d
+##     path: /tmp/RtmpjELldf/file2fc014797df2
 ##     reset: function () 
 ##     rmd: FALSE
 ##     sandpaper: TRUE
@@ -521,7 +521,7 @@ reset:
 ``` r
 
 set_config(c(handout = TRUE), path = lsn, write = TRUE, create = TRUE)
-## ℹ Writing to /tmp/Rtmpj4JxG7/file2fa97aedaf2d/config.yaml
+## ℹ Writing to /tmp/RtmpjELldf/file2fc014797df2/config.yaml
 ## → NA -> handout: true
 snd$.store$valid(lsn)
 ## [1] FALSE
@@ -549,7 +549,7 @@ snd$this_metadata$get()
 ## [1] "An Example Lesson"
 ## 
 ## $created
-## [1] "2026-11-16"
+## [1] "2026-11-30"
 ## 
 ## $keywords
 ## [1] "software, data, lesson, The Carpentries"
@@ -561,7 +561,7 @@ snd$this_metadata$get()
 ## [1] "CC-BY 4.0"
 ## 
 ## $source
-## [1] "https://github.com/carpentries/file2fa97aedaf2d"
+## [1] "https://github.com/carpentries/file2fc014797df2"
 ## 
 ## $branch
 ## [1] "main"
@@ -600,17 +600,17 @@ snd$this_metadata$get()
 ## 
 ## $date
 ## $date$created
-## [1] "2026-11-16"
+## [1] "2026-11-30"
 ## 
 ## $date$modified
-## [1] "2026-11-16"
+## [1] "2026-11-30"
 ## 
 ## $date$published
-## [1] "2026-11-16"
+## [1] "2026-11-30"
 ## 
 ## 
 ## $url
-## [1] "https://carpentries.github.io/file2fa97aedaf2d/"
+## [1] "https://carpentries.github.io/file2fc014797df2/"
 ## 
 ## $cff
 ## [1] "CITATION.cff"
@@ -631,18 +631,18 @@ writeLines(snd$fill_metadata_template(snd$this_metadata))
 ## {
 ##   "@context": "https://schema.org",
 ##   "@type": "LearningResource",
-##   "@id": "https://carpentries.github.io/file2fa97aedaf2d/index.html",
+##   "@id": "https://carpentries.github.io/file2fc014797df2/index.html",
 ##   "inLanguage": "en",
 ##   "dct:conformsTo": "https://bioschemas.org/profiles/LearningResource/1.0-RELEASE",
 ##   "description": "A Carpentries Lesson teaching foundational data and coding skills to researchers worldwide",
 ##   "keywords": "software, data, lesson, The Carpentries",
 ##   "name": "An Example Lesson",
 ##   "creativeWorkStatus": "active",
-##   "url": "https://carpentries.github.io/file2fa97aedaf2d/index.html",
-##   "identifier": "https://carpentries.github.io/file2fa97aedaf2d/index.html",
-##   "dateCreated": "2026-11-16",
-##   "dateModified": "2026-11-16",
-##   "datePublished": "2026-11-16"
+##   "url": "https://carpentries.github.io/file2fc014797df2/index.html",
+##   "identifier": "https://carpentries.github.io/file2fc014797df2/index.html",
+##   "dateCreated": "2026-11-30",
+##   "dateModified": "2026-11-30",
+##   "datePublished": "2026-11-30"
 ## }
 ```
 
@@ -657,40 +657,40 @@ system:
 snd <- asNamespace("sandpaper")
 snd$.resources$get()
 ## $.
-##   /tmp/Rtmpj4JxG7/file2fa97aedaf2d/CODE_OF_CONDUCT.md 
-## "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/CODE_OF_CONDUCT.md" 
-##           /tmp/Rtmpj4JxG7/file2fa97aedaf2d/LICENSE.md 
-##         "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/LICENSE.md" 
-##          /tmp/Rtmpj4JxG7/file2fa97aedaf2d/config.yaml 
-##        "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/config.yaml" 
-##             /tmp/Rtmpj4JxG7/file2fa97aedaf2d/index.md 
-##           "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/index.md" 
-##             /tmp/Rtmpj4JxG7/file2fa97aedaf2d/links.md 
-##           "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/links.md" 
+##   /tmp/RtmpjELldf/file2fc014797df2/CODE_OF_CONDUCT.md 
+## "/tmp/RtmpjELldf/file2fc014797df2/CODE_OF_CONDUCT.md" 
+##           /tmp/RtmpjELldf/file2fc014797df2/LICENSE.md 
+##         "/tmp/RtmpjELldf/file2fc014797df2/LICENSE.md" 
+##          /tmp/RtmpjELldf/file2fc014797df2/config.yaml 
+##        "/tmp/RtmpjELldf/file2fc014797df2/config.yaml" 
+##             /tmp/RtmpjELldf/file2fc014797df2/index.md 
+##           "/tmp/RtmpjELldf/file2fc014797df2/index.md" 
+##             /tmp/RtmpjELldf/file2fc014797df2/links.md 
+##           "/tmp/RtmpjELldf/file2fc014797df2/links.md" 
 ## 
 ## $episodes
-##    /tmp/Rtmpj4JxG7/file2fa97aedaf2d/episodes/introduction.md 
-##  "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/episodes/introduction.md" 
-##   /tmp/Rtmpj4JxG7/file2fa97aedaf2d/episodes/first-example.md 
-## "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/episodes/first-example.md" 
+##    /tmp/RtmpjELldf/file2fc014797df2/episodes/introduction.md 
+##  "/tmp/RtmpjELldf/file2fc014797df2/episodes/introduction.md" 
+##   /tmp/RtmpjELldf/file2fc014797df2/episodes/first-example.md 
+## "/tmp/RtmpjELldf/file2fc014797df2/episodes/first-example.md" 
 ## 
 ## $instructors
-##   /tmp/Rtmpj4JxG7/file2fa97aedaf2d/instructors/instructor-notes.md 
-## "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/instructors/instructor-notes.md" 
+##   /tmp/RtmpjELldf/file2fc014797df2/instructors/instructor-notes.md 
+## "/tmp/RtmpjELldf/file2fc014797df2/instructors/instructor-notes.md" 
 ## 
 ## $learners
-##   /tmp/Rtmpj4JxG7/file2fa97aedaf2d/learners/reference.md 
-## "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/learners/reference.md" 
-##       /tmp/Rtmpj4JxG7/file2fa97aedaf2d/learners/setup.md 
-##     "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/learners/setup.md" 
+##   /tmp/RtmpjELldf/file2fc014797df2/learners/reference.md 
+## "/tmp/RtmpjELldf/file2fc014797df2/learners/reference.md" 
+##       /tmp/RtmpjELldf/file2fc014797df2/learners/setup.md 
+##     "/tmp/RtmpjELldf/file2fc014797df2/learners/setup.md" 
 ## 
 ## $profiles
-##   /tmp/Rtmpj4JxG7/file2fa97aedaf2d/profiles/learner-profiles.md 
-## "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/profiles/learner-profiles.md" 
+##   /tmp/RtmpjELldf/file2fc014797df2/profiles/learner-profiles.md 
+## "/tmp/RtmpjELldf/file2fc014797df2/profiles/learner-profiles.md" 
 ## 
 ## $`renv/profiles/lesson-requirements`
 ##                                                                                
-## "/tmp/Rtmpj4JxG7/file2fa97aedaf2d/renv/profiles/lesson-requirements/renv.lock"
+## "/tmp/RtmpjELldf/file2fc014797df2/renv/profiles/lesson-requirements/renv.lock"
 ```
 
 ## Global and Local Variables
@@ -931,10 +931,10 @@ snd$instructor_globals$get()
 ## NULL
 ## 
 ## $pegboard_version
-##  (0.7.9)
+##  (0.8.0)
 ## 
 ## $pegboard_cfg
-## [1] "carpentries/pegboard/tree/7dc6acfdd6233c0d124a0ecf288325edc40dd96d"
+## [1] "carpentries/pegboard/tree/10238703362ff7cfc228cdd1d315590bc960e496"
 ## 
 ## $varnish_version
 ##  (1.1.4)
@@ -946,7 +946,7 @@ snd$instructor_globals$get()
 ## <a href="https://github.com/carpentries/sandpaper">sandpaper (0.21.2)</a>
 ## 
 ## $pegboard_link
-## <a href="https://github.com/carpentries/pegboard/tree/7dc6acfdd6233c0d124a0ecf288325edc40dd96d">pegboard (0.7.9)</a>
+## <a href="https://github.com/carpentries/pegboard/tree/10238703362ff7cfc228cdd1d315590bc960e496">pegboard (0.8.0)</a>
 ## 
 ## $varnish_link
 ## <a href="https://github.com/carpentries/varnish/tree/355757f9537fdee36589c18408ab21c0b19d42b7">varnish (1.1.4)</a>
@@ -1191,10 +1191,10 @@ snd$learner_globals$get()
 ## NULL
 ## 
 ## $pegboard_version
-##  (0.7.9)
+##  (0.8.0)
 ## 
 ## $pegboard_cfg
-## [1] "carpentries/pegboard/tree/7dc6acfdd6233c0d124a0ecf288325edc40dd96d"
+## [1] "carpentries/pegboard/tree/10238703362ff7cfc228cdd1d315590bc960e496"
 ## 
 ## $varnish_version
 ##  (1.1.4)
@@ -1206,7 +1206,7 @@ snd$learner_globals$get()
 ## <a href="https://github.com/carpentries/sandpaper">sandpaper (0.21.2)</a>
 ## 
 ## $pegboard_link
-## <a href="https://github.com/carpentries/pegboard/tree/7dc6acfdd6233c0d124a0ecf288325edc40dd96d">pegboard (0.7.9)</a>
+## <a href="https://github.com/carpentries/pegboard/tree/10238703362ff7cfc228cdd1d315590bc960e496">pegboard (0.8.0)</a>
 ## 
 ## $varnish_link
 ## <a href="https://github.com/carpentries/varnish/tree/355757f9537fdee36589c18408ab21c0b19d42b7">varnish (1.1.4)</a>
@@ -1294,7 +1294,7 @@ does not modify the language of the user session:
 
 snd <- asNamespace("sandpaper")
 snd$set_config(c(lang = "es"), path = lsn, create = TRUE, write = TRUE)
-## ℹ Writing to /tmp/Rtmpj4JxG7/file2fa97aedaf2d/config.yaml
+## ℹ Writing to /tmp/RtmpjELldf/file2fc014797df2/config.yaml
 ## → NA -> lang: 'es'
 snd$this_lesson(lsn)
 whisker::whisker.render("Edit this page: {{ translate.EditThisPage }}",
@@ -1311,7 +1311,7 @@ config:
 ``` r
 
 snd$set_config(c(lang = "en"), path = lsn, create = TRUE, write = TRUE)
-## ℹ Writing to /tmp/Rtmpj4JxG7/file2fa97aedaf2d/config.yaml
+## ℹ Writing to /tmp/RtmpjELldf/file2fc014797df2/config.yaml
 ## → lang: 'es' -> lang: 'en'
 snd$this_lesson(lsn)
 whisker::whisker.render("Edit this page: {{ translate.EditThisPage }}",
@@ -1437,7 +1437,7 @@ called `site/_pkgdown.yaml`.
 ``` yaml
 # ------------------------------------------------------------------ information
 # This file was generated by sandpaper version '0.21.2'
-# If you want to make changes, please edit '/tmp/Rtmpj4JxG7/file2fa97aedaf2d/config.yaml'
+# If you want to make changes, please edit '/tmp/RtmpjELldf/file2fc014797df2/config.yaml'
 # ------------------------------------------------------------------ information
 
 title: An Example Lesson
@@ -1449,8 +1449,8 @@ home:
 template:
   package: varnish
   params:
-    time: 2026-11-16 15:41:09 +0000
-    source: https://github.com/carpentries/file2fa97aedaf2d
+    time: 2026-11-30 14:32:29 +0000
+    source: https://github.com/carpentries/file2fc014797df2
     branch: main
     contact: team@carpentries.org
     license: CC-BY 4.0
@@ -1471,7 +1471,7 @@ template:
     retired: no
     doi: ~
     title: An Example Lesson
-    created: '2026-11-16'
+    created: '2026-11-30'
     keywords: software, data, lesson, The Carpentries
     episodes: ~
     learners: ~
@@ -1507,10 +1507,10 @@ pkg[c("lang", "src_path", "dst_path", "meta")]
 ## [1] "en"
 ## 
 ## $src_path
-## /tmp/Rtmpj4JxG7/file2fa97aedaf2d/site
+## /tmp/RtmpjELldf/file2fc014797df2/site
 ## 
 ## $dst_path
-## /tmp/Rtmpj4JxG7/file2fa97aedaf2d/site/docs
+## /tmp/RtmpjELldf/file2fc014797df2/site/docs
 ## 
 ## $meta
 ## $meta$title
@@ -1536,10 +1536,10 @@ pkg[c("lang", "src_path", "dst_path", "meta")]
 ## 
 ## $meta$template$params
 ## $meta$template$params$time
-## [1] "2026-11-16 15:41:09 +0000"
+## [1] "2026-11-30 14:32:29 +0000"
 ## 
 ## $meta$template$params$source
-## [1] "https://github.com/carpentries/file2fa97aedaf2d"
+## [1] "https://github.com/carpentries/file2fc014797df2"
 ## 
 ## $meta$template$params$branch
 ## [1] "main"
@@ -1602,7 +1602,7 @@ pkg[c("lang", "src_path", "dst_path", "meta")]
 ## [1] "An Example Lesson"
 ## 
 ## $meta$template$params$created
-## [1] "2026-11-16"
+## [1] "2026-11-30"
 ## 
 ## $meta$template$params$keywords
 ## [1] "software, data, lesson, The Carpentries"
@@ -1635,8 +1635,8 @@ writeLines(yaml::as.yaml(dat[c("lang", "site", "yaml")]))
 ##   root: ''
 ##   title: An Example Lesson
 ## yaml:
-##   time: 2026-11-16 15:41:09 +0000
-##   source: https://github.com/carpentries/file2fa97aedaf2d
+##   time: 2026-11-30 14:32:29 +0000
+##   source: https://github.com/carpentries/file2fc014797df2
 ##   branch: main
 ##   contact: team@carpentries.org
 ##   license: CC-BY 4.0
@@ -1657,7 +1657,7 @@ writeLines(yaml::as.yaml(dat[c("lang", "site", "yaml")]))
 ##   retired: no
 ##   doi: ~
 ##   title: An Example Lesson
-##   created: '2026-11-16'
+##   created: '2026-11-30'
 ##   keywords: software, data, lesson, The Carpentries
 ##   episodes: ~
 ##   learners: ~

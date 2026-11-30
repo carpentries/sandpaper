@@ -75,38 +75,38 @@ if (interactive() || Sys.getenv("CI") != "") {
     move_episode("experimental.md", path = tmp)
   }
 }
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 #> ℹ No schedule set, using Rmd files in episodes/ directory.
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
 #> → To remove this message, define your schedule in config.yaml or use `set_episodes()` to generate it.
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
 #> ────────────────────────────────────────────────────────────────────────
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
 #> ℹ To save this configuration, use
 #> 
 #> set_episodes(path = path, order = ep, write = TRUE)
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
-#> ☐ Edit /tmp/RtmpC1qQvZ/file1a8b524fe63f/episodes/introduction.Rmd.
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> ☐ Edit /tmp/RtmpwkAYRu/file1aa011cdf8f4/episodes/introduction.Rmd.
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
-#> ✔ First episode created in /tmp/RtmpC1qQvZ/file1a8b524fe63f/episodes/introduction.Rmd
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> ✔ First episode created in /tmp/RtmpwkAYRu/file1aa011cdf8f4/episodes/introduction.Rmd
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
 #> ℹ Using GitHub token for authenticated API request.
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
 #> ℹ Downloading workflows from https://api.github.com/repos/carpentries/workbench-workflows/releases/latest
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
 #> ℹ Workflows up-to-date!
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
 #> ℹ Consent to use package cache provided
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
 #> - The project is out-of-sync -- use `renv::status()` for details.
 #> → Searching for and installing available dependencies
@@ -135,15 +135,15 @@ if (interactive() || Sys.getenv("CI") != "") {
 #> - rappdirs      0.3.4
 #> - rlang         1.3.0
 #> - rmarkdown     2.32
-#> - sass          0.4.10
-#> - tinytex       0.61
+#> - sass          0.5.0
+#> - tinytex       0.62
 #> - xfun          0.62
 #> - yaml          2.3.12
 #> 
 #> They will be copied into the project library.
 #> 
 #> - Copying packages into the project library ... Done!
-#> - Hydrated 25 packages in 0.18 seconds.
+#> - Hydrated 25 packages in 0.13 seconds.
 #> - The project is out-of-sync -- use `renv::status()` for details.
 #> → Recording changes in lockfile
 #> The following package(s) will be updated in the lockfile:
@@ -171,21 +171,21 @@ if (interactive() || Sys.getenv("CI") != "") {
 #> - renv          [* -> 1.3.1]
 #> - rlang         [* -> 1.3.0]
 #> - rmarkdown     [* -> 2.32]
-#> - sass          [* -> 0.4.10]
-#> - tinytex       [* -> 0.61]
+#> - sass          [* -> 0.5.0]
+#> - tinytex       [* -> 0.62]
 #> - xfun          [* -> 0.62]
 #> - yaml          [* -> 2.3.12]
 #> 
 #> The version of R recorded in the lockfile will be updated:
 #> - R             [* -> 4.6.2]
 #> 
-#> - Lockfile written to "/tmp/RtmpC1qQvZ/file1a8b524fe63f/renv/profiles/lesson-requirements/renv.lock".
-#> ✔ Lesson successfully created in /tmp/RtmpC1qQvZ/file1a8b524fe63f
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b524fe63f...
+#> - Lockfile written to "/tmp/RtmpwkAYRu/file1aa011cdf8f4/renv/profiles/lesson-requirements/renv.lock".
+#> ✔ Lesson successfully created in /tmp/RtmpwkAYRu/file1aa011cdf8f4
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa011cdf8f4...
 
-#> ☐ Edit /tmp/RtmpC1qQvZ/file1a8b524fe63f/episodes/getting-started.md.
-#> ☐ Edit /tmp/RtmpC1qQvZ/file1a8b524fe63f/episodes/plotting.Rmd.
-#> ☐ Edit /tmp/RtmpC1qQvZ/file1a8b524fe63f/episodes/experimental.md.
+#> ☐ Edit /tmp/RtmpwkAYRu/file1aa011cdf8f4/episodes/getting-started.md.
+#> ☐ Edit /tmp/RtmpwkAYRu/file1aa011cdf8f4/episodes/plotting.Rmd.
+#> ☐ Edit /tmp/RtmpwkAYRu/file1aa011cdf8f4/episodes/experimental.md.
 #> episodes:
 #> - introduction.Rmd
 #> - getting-started.md

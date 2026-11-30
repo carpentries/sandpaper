@@ -31,7 +31,7 @@ two top-level elements:
 ``` r
 tmpdir <- tempfile()
 on.exit(fs::dir_delete(tmpdir))
-#> Error: [ENOENT] Failed to search directory '/tmp/RtmpC1qQvZ/file1a8b1cd5473': no such file or directory
+#> Error: [ENOENT] Failed to search directory '/tmp/RtmpwkAYRu/file1aa02faf0c5d': no such file or directory
 fs::dir_create(tmpdir)
 fs::dir_create(fs::path(tmpdir, "instructor"))
 writeLines("<p>Instructor</p>", fs::path(tmpdir, "instructor", "index.html"))
@@ -52,7 +52,7 @@ sandpaper:::read_all_html(tmpdir)
 #> 
 #> 
 #> $paths
-#> /tmp/RtmpC1qQvZ/file1a8b1cd5473/index.html
-#> /tmp/RtmpC1qQvZ/file1a8b1cd5473/instructor/index.html
+#> /tmp/RtmpwkAYRu/file1aa02faf0c5d/index.html
+#> /tmp/RtmpwkAYRu/file1aa02faf0c5d/instructor/index.html
 #> 
 ```

@@ -23,40 +23,40 @@ a yaml list
 ``` r
 tmp <- tempfile()
 create_lesson(tmp, open = FALSE, rmd = FALSE)
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 #> ℹ No schedule set, using Rmd files in episodes/ directory.
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
 #> → To remove this message, define your schedule in config.yaml or use `set_episodes()` to generate it.
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
 #> ────────────────────────────────────────────────────────────────────────
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
 #> ℹ To save this configuration, use
 #> 
 #> set_episodes(path = path, order = ep, write = TRUE)
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
-#> ☐ Edit /tmp/RtmpC1qQvZ/file1a8b7099e7f5/episodes/introduction.md.
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> ☐ Edit /tmp/RtmpwkAYRu/file1aa0142ac820/episodes/introduction.md.
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
-#> ✔ First episode created in /tmp/RtmpC1qQvZ/file1a8b7099e7f5/episodes/introduction.md
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> ✔ First episode created in /tmp/RtmpwkAYRu/file1aa0142ac820/episodes/introduction.md
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
 #> ℹ Using GitHub token for authenticated API request.
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
 #> ℹ Downloading workflows from https://api.github.com/repos/carpentries/workbench-workflows/releases/latest
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
 #> ℹ Workflows up-to-date!
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
-#> ✔ Lesson successfully created in /tmp/RtmpC1qQvZ/file1a8b7099e7f5
-#> → Creating Lesson in /tmp/RtmpC1qQvZ/file1a8b7099e7f5...
+#> ✔ Lesson successfully created in /tmp/RtmpwkAYRu/file1aa0142ac820
+#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0142ac820...
 
-#> /tmp/RtmpC1qQvZ/file1a8b7099e7f5
+#> /tmp/RtmpwkAYRu/file1aa0142ac820
 get_config(tmp)
 #> $carpentry
 #> [1] "incubator"
@@ -65,7 +65,7 @@ get_config(tmp)
 #> [1] "Lesson Title"
 #> 
 #> $created
-#> [1] "2026-11-16"
+#> [1] "2026-11-30"
 #> 
 #> $keywords
 #> [1] "software, data, lesson, The Carpentries"
@@ -77,7 +77,7 @@ get_config(tmp)
 #> [1] "CC-BY 4.0"
 #> 
 #> $source
-#> [1] "https://github.com/carpentries/file1a8b7099e7f5"
+#> [1] "https://github.com/carpentries/file1aa0142ac820"
 #> 
 #> $branch
 #> [1] "main"

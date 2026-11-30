@@ -76,3 +76,6 @@ Other contributors:
 
 - Dimitrios Theodorakis <astrodimitrios@gmail.com>
   ([ORCID](https://orcid.org/0000-0001-9288-1332)) \[contributor\]
+
+- Sven van der Burg <s.vanderburg@esciencecenter.nl>
+  ([ORCID](https://orcid.org/0000-0003-1250-6968)) \[contributor\]
