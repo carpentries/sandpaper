@@ -1,15 +1,12 @@
 lsn <- restore_fixture()
 
 cli::test_that_cli("package cache message appears correct", {
-
   msg <- readLines(system.file("resources/WELCOME", package = "renv"))
   msg <- gsub("${RENV_PATHS_ROOT}", dQuote("/path/to/cache"), msg, fixed = TRUE)
   expect_snapshot(cat(paste(c("1:", "2:"), sandpaper:::message_package_cache(msg)), sep = "\n"))
-
 })
 
 test_that("use_package_cache() will report consent implied if renv cache is present", {
-
   skip_on_cran()
   skip_on_os("windows")
   skip_if_not(fs::dir_exists(renv::paths$root()))
@@ -27,7 +24,6 @@ test_that("use_package_cache() will report consent implied if renv cache is pres
     )
   })
   expect_true(getOption("sandpaper.use_renv"))
-
 })
 
 
@@ -42,7 +38,6 @@ test_that("no_package_cache() will report revocation of consent", {
 
 
 test_that("manage_deps() will create a renv folder", {
-
   skip_on_cran()
   skip_on_os("windows")
   withr::local_options(list("renv.verbose" = TRUE))
@@ -71,11 +66,9 @@ test_that("manage_deps() will create a renv folder", {
       db_path = fs::path(path_built(lsn), "md5sum.txt")
     )
   )
-
 })
 
 test_that("manage_deps() will run without callr", {
-
   skip_on_cran()
   skip_on_os("windows")
   withr::local_options(list("renv.verbose" = TRUE))
@@ -96,13 +89,37 @@ test_that("manage_deps() will run without callr", {
     expect_message("Restoring any dependency versions") %>%
     expect_output("package dependencies")
   })
+})
 
+test_that("renv_restore() uses the default true built-in retry argument when supported", {
+  called <- NULL
 
+  with_mocked_bindings(
+    restore = function(...) {
+      called <<- list(...)
+      NULL
+    },
+    .package = "renv",
+    {
+      sandpaper:::renv_restore(
+        project = "lesson",
+        library = "library",
+        lockfile = "lockfile",
+        prompt = FALSE
+      )
+    }
+  )
+
+  if (packageVersion("renv") >= "1.2.4") {
+    expect_identical(called$retry, TRUE)
+    expect_identical(called$prompt, FALSE)
+  } else {
+    expect_false("retry" %in% names(called))
+  }
 })
 
 
 test_that("renv will not trigger a rebuild when nothing changes", {
-
   skip_on_cran()
   skip_on_os("windows")
   # nothing changes, so we do not rebuild
@@ -124,12 +141,10 @@ test_that("renv will not trigger a rebuild when nothing changes", {
   expect_false(
     renv_should_rebuild(lsn, rebuild = FALSE, db_path, profile)
   )
-
 })
 
 
 test_that("pin_version() will use_specific versions", {
-
   skip_on_cran()
   skip_on_os("windows")
   skip_if_offline()
@@ -166,12 +181,10 @@ test_that("pin_version() will use_specific versions", {
   # expect it to not appear here
   expect_true(is.null(res$Packages$withr))
   expect_equal(res$Packages$sessioninfo$Version, prev_vs)
-
 })
 
 
 test_that("Package cache changes will trigger a rebuild", {
-
   skip_on_cran()
   skip_on_os("windows")
   # nothing changes, so we do not rebuild
@@ -202,22 +215,17 @@ test_that("Package cache changes will trigger a rebuild", {
   expect_false(
     renv_should_rebuild(lsn, rebuild = FALSE, db_path, profile)
   )
-
 })
 
 
 test_that("update_cache() will update old package versions", {
-
   skip_on_cran()
   skip_on_os("windows")
   skip_if_offline()
   skip_if(covr::in_covr())
 
-
   res <- update_cache(path = fs::path(lsn, "episodes"), prompt = FALSE, quiet = FALSE)
   expect_true(
     package_version(res$sessioninfo$Version) > package_version("1.1.0")
   )
-
 })
-
