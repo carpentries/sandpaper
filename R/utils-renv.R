@@ -220,6 +220,25 @@ renv_cache_available <- function() {
   }
 }
 
+renv_restore <- function(project, library, lockfile, prompt = FALSE, retry = TRUE, ...) {
+  args <- list(
+    project = project,
+    library = library,
+    lockfile = lockfile,
+    prompt = prompt,
+    ...
+  )
+
+  # renv >= 1.2.4 added built-in retry support for restore()
+  # Keep the older behavior when an older renv is in use
+  # https://github.com/rstudio/renv/issues/1893
+  if (packageVersion("renv") >= "1.2.4") {
+    args$retry <- retry
+  }
+
+  do.call(renv::restore, args)
+}
+
 callr_manage_deps <- function(path, repos, snapshot, lockfile_exists, use_site_libs = FALSE) {
   wd        <- getwd()
   old_repos <- getOption("repos")
@@ -341,8 +360,16 @@ callr_manage_deps <- function(path, repos, snapshot, lockfile_exists, use_site_l
   #    recorded.
   if (lockfile_exists) {
     cli::cli_alert("Restoring any dependency versions")
-    res <- renv::restore(project = path, library = renv_lib,
-      lockfile = renv_lock, prompt = FALSE)
+    restore_args <- list(
+      project = path,
+      library = renv_lib,
+      lockfile = renv_lock,
+      prompt = FALSE
+    )
+    if (packageVersion("renv") >= "1.2.4") {
+      restore_args$retry <- TRUE
+    }
+    res <- do.call(renv::restore, restore_args)
   }
   if (snapshot) {
     # 3. Load the current profile, unloading it when we exit

@@ -156,7 +156,7 @@ get_resource_list <- function(path, trim = FALSE, subfolder = NULL, warn = FALSE
 
 get_sources <- function(path, subfolder = "episodes") {
   pe <- enforce_dir(fs::path(root_path(path), subfolder))
-  fs::path_abs(fs::dir_ls(pe, regexp = "*R?md"))
+  fs::path_abs(fs::dir_ls(pe, regexp = "*R?md", type = "file"))
 }
 
 get_source_artifacts <- function(path, subfolder = "episodes") {
