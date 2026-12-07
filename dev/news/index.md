@@ -1,5 +1,41 @@
 # Changelog
 
+## sandpaper 0.21.2 \[2026-11-16\]
+
+### NEW FEATURES
+
+- Dutch translation support (thank you
+  [@svenvanderburg](https://github.com/svenvanderburg)!)
+
+### FIXES
+
+- Fix broken images in articles and vignettes package documentation
+- Update mathjax pkgdown option to remove a deprecation warning
+
+### ACCESSIBILITY
+
+- Change “Key Points” callout to use an h2 heading instead of a span
+  element for easier nagivation
+
+## sandpaper 0.21.1 \[2026-09-29\]
+
+### IMPROVEMENTS
+
+- Add LINKS accordion in sidebar for mobile view
+- Add “retired” lesson lifecycle option
+
+## sandpaper 0.21.0 \[2026-08-26\]
+
+### NEW FEATURES
+
+- Support HPC Carpentry lesson structure
+
+### IMPROVEMENTS
+
+- Improve breadcrumb UI by lengthening prev and next text and adding
+  ellipsis (implemented in varnish)
+- Fix Windows test fixtures with improved retry
+
 ## sandpaper 0.20.2 \[2026-05-19\]
 
 ### HOTFIX RELEASE

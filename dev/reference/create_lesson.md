@@ -50,29 +50,39 @@ the path to the new lesson
 tmp <- tempfile()
 on.exit(unlink(tmp))
 lsn <- create_lesson(tmp, name = "This Lesson", open = FALSE)
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
 #> ℹ No schedule set, using Rmd files in episodes/ directory.
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
 #> → To remove this message, define your schedule in config.yaml or use `set_episodes()` to generate it.
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
 #> ────────────────────────────────────────────────────────────────────────
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
 #> ℹ To save this configuration, use
 #> 
 #> set_episodes(path = path, order = ep, write = TRUE)
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
-#> ☐ Edit /tmp/RtmpACXc8B/file1aa475bc7298/episodes/introduction.Rmd.
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
-#> ✔ First episode created in /tmp/RtmpACXc8B/file1aa475bc7298/episodes/introduction.Rmd
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
+#> ☐ Edit /tmp/RtmpfoloFD/file1e2c5f0be9e1/episodes/introduction.Rmd.
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
+#> ✔ First episode created in /tmp/RtmpfoloFD/file1e2c5f0be9e1/episodes/introduction.Rmd
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
 #> ℹ Using GitHub token for authenticated API request.
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
 #> ℹ Downloading workflows from https://api.github.com/repos/carpentries/workbench-workflows/releases/latest
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
 #> ℹ Workflows up-to-date!
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
 #> ℹ Consent to use package cache provided
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
 #> - The project is out-of-sync -- use `renv::status()` for details.
 #> → Searching for and installing available dependencies
 #> → Hydrating
@@ -93,27 +103,27 @@ lsn <- create_lesson(tmp, name = "This Lesson", open = FALSE)
 #> - htmltools     0.5.9
 #> - jquerylib     0.1.4
 #> - jsonlite      2.0.0
-#> - knitr         1.51
+#> - knitr         1.52
 #> - lifecycle     1.0.5
 #> - memoise       2.0.1
 #> - mime          0.13
 #> - rappdirs      0.3.4
 #> - rlang         1.3.0
-#> - rmarkdown     2.31
-#> - sass          0.4.10
-#> - tinytex       0.60
-#> - xfun          0.60
+#> - rmarkdown     2.32
+#> - sass          0.5.0
+#> - tinytex       0.62
+#> - xfun          0.63
 #> - yaml          2.3.12
 #> 
 #> They will be copied into the project library.
 #> 
 #> - Copying packages into the project library ... Done!
-#> - Hydrated 25 packages in 0.18 seconds.
+#> - Hydrated 25 packages in 0.1 seconds.
 #> - The project is out-of-sync -- use `renv::status()` for details.
 #> → Recording changes in lockfile
 #> The following package(s) will be updated in the lockfile:
 #> 
-#> # https://packagemanager.posit.co/cran/__linux__/noble/latest ----------------
+#> # https://packagemanager.posit.co/cran/__linux__/resolute/latest -------------
 #> - R6            [* -> 2.6.1]
 #> - base64enc     [* -> 0.1-6]
 #> - bslib         [* -> 0.12.0]
@@ -128,25 +138,26 @@ lsn <- create_lesson(tmp, name = "This Lesson", open = FALSE)
 #> - htmltools     [* -> 0.5.9]
 #> - jquerylib     [* -> 0.1.4]
 #> - jsonlite      [* -> 2.0.0]
-#> - knitr         [* -> 1.51]
+#> - knitr         [* -> 1.52]
 #> - lifecycle     [* -> 1.0.5]
 #> - memoise       [* -> 2.0.1]
 #> - mime          [* -> 0.13]
 #> - rappdirs      [* -> 0.3.4]
-#> - renv          [* -> 1.2.4]
+#> - renv          [* -> 1.3.1]
 #> - rlang         [* -> 1.3.0]
-#> - rmarkdown     [* -> 2.31]
-#> - sass          [* -> 0.4.10]
-#> - tinytex       [* -> 0.60]
-#> - xfun          [* -> 0.60]
+#> - rmarkdown     [* -> 2.32]
+#> - sass          [* -> 0.5.0]
+#> - tinytex       [* -> 0.62]
+#> - xfun          [* -> 0.63]
 #> - yaml          [* -> 2.3.12]
 #> 
 #> The version of R recorded in the lockfile will be updated:
-#> - R             [* -> 4.6.1]
+#> - R             [* -> 4.6.2]
 #> 
-#> - Lockfile written to "/tmp/RtmpACXc8B/file1aa475bc7298/renv/profiles/lesson-requirements/renv.lock".
-#> ✔ Lesson successfully created in /tmp/RtmpACXc8B/file1aa475bc7298
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa475bc7298...
+#> - Lockfile written to "/tmp/RtmpfoloFD/file1e2c5f0be9e1/renv/profiles/lesson-requirements/renv.lock".
+#> ✔ Lesson successfully created in /tmp/RtmpfoloFD/file1e2c5f0be9e1
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c5f0be9e1...
+
 lsn
-#> /tmp/RtmpACXc8B/file1aa475bc7298
+#> /tmp/RtmpfoloFD/file1e2c5f0be9e1
 ```

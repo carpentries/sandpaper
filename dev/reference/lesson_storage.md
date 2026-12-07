@@ -90,37 +90,47 @@ These storage objects are:
 ``` r
 tmp <- tempfile()
 create_lesson(tmp, open = FALSE, rmd = FALSE)
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
 #> ℹ No schedule set, using Rmd files in episodes/ directory.
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
 #> → To remove this message, define your schedule in config.yaml or use `set_episodes()` to generate it.
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
 #> ────────────────────────────────────────────────────────────────────────
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
 #> ℹ To save this configuration, use
 #> 
 #> set_episodes(path = path, order = ep, write = TRUE)
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
-#> ☐ Edit /tmp/RtmpACXc8B/file1aa4545489ad/episodes/introduction.md.
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
-#> ✔ First episode created in /tmp/RtmpACXc8B/file1aa4545489ad/episodes/introduction.md
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
+#> ☐ Edit /tmp/RtmpfoloFD/file1e2c7aff3c16/episodes/introduction.md.
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
+#> ✔ First episode created in /tmp/RtmpfoloFD/file1e2c7aff3c16/episodes/introduction.md
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
 #> ℹ Using GitHub token for authenticated API request.
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
 #> ℹ Downloading workflows from https://api.github.com/repos/carpentries/workbench-workflows/releases/latest
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
 #> ℹ Workflows up-to-date!
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
-#> ✔ Lesson successfully created in /tmp/RtmpACXc8B/file1aa4545489ad
-#> → Creating Lesson in /tmp/RtmpACXc8B/file1aa4545489ad...
-#> /tmp/RtmpACXc8B/file1aa4545489ad
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
+#> ✔ Lesson successfully created in /tmp/RtmpfoloFD/file1e2c7aff3c16
+#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c7aff3c16...
+
+#> /tmp/RtmpfoloFD/file1e2c7aff3c16
 # Read the lesson into cache
 system.time(sandpaper:::this_lesson(tmp))
 #>    user  system elapsed 
-#>   0.142   0.005   0.146 
+#>   0.110   0.003   0.113 
 system.time(sandpaper:::this_lesson(tmp)) # less time to read in once cached
 #>    user  system elapsed 
-#>   0.001   0.002   0.003 
+#>   0.000   0.001   0.002 
 l <- sandpaper:::this_lesson(tmp)
 l
 #> <Lesson>
@@ -141,7 +151,7 @@ l
 #>     load_built: function () 
 #>     n_problems: active binding
 #>     overview: FALSE
-#>     path: /tmp/RtmpACXc8B/file1aa4545489ad
+#>     path: /tmp/RtmpfoloFD/file1e2c7aff3c16
 #>     reset: function () 
 #>     rmd: FALSE
 #>     sandpaper: TRUE
@@ -159,9 +169,9 @@ l
 sandpaper:::clear_this_lesson()
 system.time(sandpaper:::this_lesson(tmp)) # have to re-read the lesson
 #>    user  system elapsed 
-#>   0.147   0.004   0.151 
+#>   0.106   0.003   0.108 
 system.time(sandpaper:::this_lesson(tmp))
 #>    user  system elapsed 
-#>   0.001   0.001   0.003 
+#>   0.001   0.001   0.001 
 unlink(tmp)
 ```

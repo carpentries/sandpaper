@@ -29,6 +29,7 @@ for details of how to do so in the source code for `{sandpaper}`.
     #> - fr
     #> - it
     #> - ja
+    #> - nl
     #> - uk
 
 ## See also
@@ -40,5 +41,5 @@ for an overview of providing translations.
 
 ``` r
 known_languages()
-#> [1] "en" "de" "es" "fr" "it" "ja" "uk"
+#> [1] "en" "de" "es" "fr" "it" "ja" "nl" "uk"
 ```
