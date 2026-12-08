@@ -68,42 +68,42 @@ child files will cause the source file to change as well.
 # The setup needs to include an R Markdown file with a child file.
 tmp <- tempfile()
 on.exit(fs::dir_delete(tmp), add = TRUE)
-#> Error: [ENOENT] Failed to search directory '/tmp/RtmpwkAYRu/file1aa0746d96b8': no such file or directory
+#> Error: [ENOENT] Failed to search directory '/tmp/RtmpqX2OXF/file1dbf197edb1f': no such file or directory
 create_lesson(tmp, rmd = FALSE, open = FALSE)
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 #> ℹ No schedule set, using Rmd files in episodes/ directory.
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
 #> → To remove this message, define your schedule in config.yaml or use `set_episodes()` to generate it.
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
 #> ────────────────────────────────────────────────────────────────────────
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
 #> ℹ To save this configuration, use
 #> 
 #> set_episodes(path = path, order = ep, write = TRUE)
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
-#> ☐ Edit /tmp/RtmpwkAYRu/file1aa0746d96b8/episodes/introduction.md.
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> ☐ Edit /tmp/RtmpqX2OXF/file1dbf197edb1f/episodes/introduction.md.
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
-#> ✔ First episode created in /tmp/RtmpwkAYRu/file1aa0746d96b8/episodes/introduction.md
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> ✔ First episode created in /tmp/RtmpqX2OXF/file1dbf197edb1f/episodes/introduction.md
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
 #> ℹ Using GitHub token for authenticated API request.
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
 #> ℹ Downloading workflows from https://api.github.com/repos/carpentries/workbench-workflows/releases/latest
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
 #> ℹ Workflows up-to-date!
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
-#> ✔ Lesson successfully created in /tmp/RtmpwkAYRu/file1aa0746d96b8
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa0746d96b8...
+#> ✔ Lesson successfully created in /tmp/RtmpqX2OXF/file1dbf197edb1f
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf197edb1f...
 
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f
 # get namespace to use internal functions
 sp <- asNamespace("sandpaper")
 db <- fs::path(tmp, "site/built/md5sum.txt")
@@ -127,38 +127,38 @@ class(lsn)
 children <- sp$get_lineages(lsn)
 print(children)
 #> $`episodes/introduction.Rmd`
-#> [1] "/tmp/RtmpwkAYRu/file1aa0746d96b8/episodes/introduction.Rmd"
-#> [2] "/tmp/RtmpwkAYRu/file1aa0746d96b8/episodes/files/hi.md"     
+#> [1] "/tmp/RtmpqX2OXF/file1dbf197edb1f/episodes/introduction.Rmd"
+#> [2] "/tmp/RtmpqX2OXF/file1dbf197edb1f/episodes/files/hi.md"     
 #> 
 #> $CODE_OF_CONDUCT.md
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/CODE_OF_CONDUCT.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/CODE_OF_CONDUCT.md
 #> 
 #> $CONTRIBUTING.md
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/CONTRIBUTING.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/CONTRIBUTING.md
 #> 
 #> $LICENSE.md
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/LICENSE.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/LICENSE.md
 #> 
 #> $README.md
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/README.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/README.md
 #> 
 #> $index.md
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/index.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/index.md
 #> 
 #> $links.md
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/links.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/links.md
 #> 
 #> $`instructors/instructor-notes.md`
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/instructors/instructor-notes.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/instructors/instructor-notes.md
 #> 
 #> $`learners/reference.md`
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/learners/reference.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/learners/reference.md
 #> 
 #> $`learners/setup.md`
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/learners/setup.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/learners/setup.md
 #> 
 #> $`profiles/learner-profiles.md`
-#> /tmp/RtmpwkAYRu/file1aa0746d96b8/profiles/learner-profiles.md
+#> /tmp/RtmpqX2OXF/file1dbf197edb1f/profiles/learner-profiles.md
 #> 
 
 # hash_children ---------------------------------------------------

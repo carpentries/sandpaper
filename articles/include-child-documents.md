@@ -128,7 +128,7 @@ attached base packages:
 
 loaded via a namespace (and not attached):
 [1] compiler_4.6.2 cli_3.6.6      tools_4.6.2    otel_0.3.0     knitr_1.52    
-[6] xfun_0.62      rlang_1.3.0    evaluate_1.0.5
+[6] xfun_0.63      rlang_1.3.0    evaluate_1.0.5
 ```
 
 ::::::::::::::::::::::::::::::::::::: keypoints
@@ -218,7 +218,7 @@ exercises: 2
 ---
 
 ```output
-The time is: 2026-11-30 14:32:39
+The time is: 2026-12-08 14:36:54
 ```
 ````
 
@@ -356,7 +356,7 @@ attached base packages:
 
 loaded via a namespace (and not attached):
 [1] compiler_4.6.2 cli_3.6.6      tools_4.6.2    otel_0.3.0     knitr_1.52    
-[6] xfun_0.62      rlang_1.3.0    evaluate_1.0.5
+[6] xfun_0.63      rlang_1.3.0    evaluate_1.0.5
 ```
 
 ::::::::::::::::::::::::::::::::::::: keypoints

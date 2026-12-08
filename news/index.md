@@ -1,5 +1,23 @@
 # Changelog
 
+## sandpaper 0.21.3 \[2026-12-08\]
+
+### IMPROVEMENTS
+
+- [`renv::restore`](https://rstudio.github.io/renv/reference/restore.html)
+  now provides a `retry` option, improving robustness of associated
+  sandpaper functions like `manage_deps`
+
+### FIXES
+
+- Fix the typo in the HPCC workbench overlay customisation env variable,
+  resulting in a silent failure in reading in a user-set repository
+  variable
+- Fix `get_sources` so that file listing on MacOS doesn’t include
+  directories and result in test failures
+- Add CODECOV_TOKEN to the test-coverage workflow to allow uploads for
+  protected sources
+
 ## sandpaper 0.21.2 \[2026-11-16\]
 
 ### NEW FEATURES

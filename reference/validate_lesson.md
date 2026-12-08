@@ -61,38 +61,38 @@ test can be found at
 ``` r
 tmp <- tempfile()
 lsn <- create_lesson(tmp, open = FALSE)
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 #> ℹ No schedule set, using Rmd files in episodes/ directory.
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
 #> → To remove this message, define your schedule in config.yaml or use `set_episodes()` to generate it.
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
 #> ────────────────────────────────────────────────────────────────────────
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
 #> ℹ To save this configuration, use
 #> 
 #> set_episodes(path = path, order = ep, write = TRUE)
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
-#> ☐ Edit /tmp/RtmpwkAYRu/file1aa040b6ed0a/episodes/introduction.Rmd.
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> ☐ Edit /tmp/RtmpqX2OXF/file1dbf611ceee9/episodes/introduction.Rmd.
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
-#> ✔ First episode created in /tmp/RtmpwkAYRu/file1aa040b6ed0a/episodes/introduction.Rmd
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> ✔ First episode created in /tmp/RtmpqX2OXF/file1dbf611ceee9/episodes/introduction.Rmd
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
 #> ℹ Using GitHub token for authenticated API request.
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
 #> ℹ Downloading workflows from https://api.github.com/repos/carpentries/workbench-workflows/releases/latest
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
 #> ℹ Workflows up-to-date!
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
 #> ℹ Consent to use package cache provided
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
 #> - The project is out-of-sync -- use `renv::status()` for details.
 #> → Searching for and installing available dependencies
@@ -123,13 +123,13 @@ lsn <- create_lesson(tmp, open = FALSE)
 #> - rmarkdown     2.32
 #> - sass          0.5.0
 #> - tinytex       0.62
-#> - xfun          0.62
+#> - xfun          0.63
 #> - yaml          2.3.12
 #> 
 #> They will be copied into the project library.
 #> 
 #> - Copying packages into the project library ... Done!
-#> - Hydrated 25 packages in 0.12 seconds.
+#> - Hydrated 25 packages in 0.17 seconds.
 #> - The project is out-of-sync -- use `renv::status()` for details.
 #> → Recording changes in lockfile
 #> The following package(s) will be updated in the lockfile:
@@ -159,15 +159,15 @@ lsn <- create_lesson(tmp, open = FALSE)
 #> - rmarkdown     [* -> 2.32]
 #> - sass          [* -> 0.5.0]
 #> - tinytex       [* -> 0.62]
-#> - xfun          [* -> 0.62]
+#> - xfun          [* -> 0.63]
 #> - yaml          [* -> 2.3.12]
 #> 
 #> The version of R recorded in the lockfile will be updated:
 #> - R             [* -> 4.6.2]
 #> 
-#> - Lockfile written to "/tmp/RtmpwkAYRu/file1aa040b6ed0a/renv/profiles/lesson-requirements/renv.lock".
-#> ✔ Lesson successfully created in /tmp/RtmpwkAYRu/file1aa040b6ed0a
-#> → Creating Lesson in /tmp/RtmpwkAYRu/file1aa040b6ed0a...
+#> - Lockfile written to "/tmp/RtmpqX2OXF/file1dbf611ceee9/renv/profiles/lesson-requirements/renv.lock".
+#> ✔ Lesson successfully created in /tmp/RtmpqX2OXF/file1dbf611ceee9
+#> → Creating Lesson in /tmp/RtmpqX2OXF/file1dbf611ceee9...
 
 validate_lesson(lsn, headings = TRUE)
 #> ── Validating Headings ─────────────────────────────────────────────────

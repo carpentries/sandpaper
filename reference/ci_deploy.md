@@ -142,7 +142,7 @@ cli::cli_h2("Create Lesson")
 #> 
 restore_fixture <- snd$create_test_lesson()
 #> → Bootstrapping example lesson
-#> ℹ Lesson bootstrapped in 3.416659 secs
+#> ℹ Lesson bootstrapped in 3.603503 secs
 #> → Bootstrapping example lesson
 
 res <- getOption("sandpaper.test_fixture")
@@ -152,10 +152,10 @@ cli::cli_h2("Create Remote")
 #> 
 rmt <- fs::file_temp(pattern = "REMOTE-")
 snd$setup_local_remote(repo = res, remote = rmt, verbose = FALSE)
-#> ℹ Remote set up in 0.01492858 secs
+#> ℹ Remote set up in 0.01511788 secs
 tok <- Sys.time()
 cli::cli_alert_info("Elapsed time: {round(tok - tik, 2)} seconds")
-#> ℹ Elapsed time: 3.46 seconds
+#> ℹ Elapsed time: 3.66 seconds
 
 # reporting -----
 # The repository should only have one branch and the remote should be in
@@ -168,8 +168,8 @@ gert::git_branch_list(repo = res)[c('name', 'commit', 'updated')]
 #> # A tibble: 2 × 3
 #>   name                 commit                        updated            
 #>   <chr>                <chr>                         <dttm>             
-#> 1 main                 126a19a2ece16203872fc076890f… 2026-11-30 14:31:06
-#> 2 sandpaper-local/main 126a19a2ece16203872fc076890f… 2026-11-30 14:31:06
+#> 1 main                 e730acfdc8a8f5b169428c9c9350… 2026-12-08 14:35:18
+#> 2 sandpaper-local/main e730acfdc8a8f5b169428c9c9350… 2026-12-08 14:35:18
 cli::cli_h2("First episode status")
 #> ── First episode status ──
 #> 
@@ -177,12 +177,12 @@ gert::git_stat_files("episodes/introduction.Rmd", repo = res)
 #> # A tibble: 1 × 5
 #>   file             created             modified            commits head 
 #> * <chr>            <dttm>              <dttm>                <int> <chr>
-#> 1 episodes/introd… 2026-11-30 14:31:06 2026-11-30 14:31:06       1 126a…
+#> 1 episodes/introd… 2026-12-08 14:35:18 2026-12-08 14:35:18       1 e730…
 gert::git_stat_files("episodes/introduction.Rmd", repo = rmt)
 #> # A tibble: 1 × 5
 #>   file             created             modified            commits head 
 #> * <chr>            <dttm>              <dttm>                <int> <chr>
-#> 1 episodes/introd… 2026-11-30 14:31:06 2026-11-30 14:31:06       1 126a…
+#> 1 episodes/introd… 2026-12-08 14:35:18 2026-12-08 14:35:18       1 e730…
 
 # DEPLOY ------------------------------------------------------------------
 tik <- Sys.time()
@@ -196,28 +196,28 @@ sandpaper:::ci_deploy(path = res, remote = "sandpaper-local")
 #> Switched to a new branch 'md-outputs'
 #> Running git rm -rf --quiet .
 #> Running git commit --allow-empty -m 'Initializing md-outputs branch'
-#> [md-outputs (root-commit) 03f3f54] Initializing md-outputs branch
+#> [md-outputs (root-commit) e3fae0a] Initializing md-outputs branch
 #> Running git push sandpaper-local 'HEAD:md-outputs'
-#> To /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279
+#> To /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100
 #>  * [new branch]      HEAD -> md-outputs
 #> Running git checkout main
-#> Your branch is up to date with 'sandpaper-local/main'.
 #> Switched to branch 'main'
+#> Your branch is up to date with 'sandpaper-local/main'.
 #> ::endgroup::
 #> ::group::Fetch sandpaper-local/md-outputs
 #> Running git remote set-branches sandpaper-local md-outputs
 #> Running git fetch sandpaper-local md-outputs
-#> From /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279
+#> From /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100
 #>  * branch            md-outputs -> FETCH_HEAD
 #> Running git remote set-branches sandpaper-local '*'
 #> ::endgroup::
 #> ::group::Add worktree for sandpaper-local/md-outputs in site/built
 #> Running git worktree add --track -B md-outputs \
-#>   /tmp/RtmpwkAYRu/file1aa061dccbab/lesson-example/site/built \
+#>   /tmp/RtmpqX2OXF/file1dbf1c103015/lesson-example/site/built \
 #>   sandpaper-local/md-outputs
-#> Preparing worktree (resetting branch 'md-outputs'; was at 03f3f54)
+#> Preparing worktree (resetting branch 'md-outputs'; was at e3fae0a)
 #> branch 'md-outputs' set up to track 'sandpaper-local/md-outputs'.
-#> HEAD is now at 03f3f54 Initializing md-outputs branch
+#> HEAD is now at e3fae0a Initializing md-outputs branch
 #> ::endgroup::
 #> ::group::Build Markdown Sources
 #> ℹ Checking renv dependencies
@@ -231,11 +231,11 @@ sandpaper:::ci_deploy(path = res, remote = "sandpaper-local")
 #> ℹ Using package cache in /home/runner/.cache/R/renv
 #> 
 #> 
-#> processing file: /tmp/RtmpwkAYRu/file1aa061dccbab/lesson-example/episodes/introduction.Rmd
+#> processing file: /tmp/RtmpqX2OXF/file1dbf1c103015/lesson-example/episodes/introduction.Rmd
 #> 1/3          
 #> 2/3 [pyramid]
 #> 3/3          
-#> output file: /tmp/RtmpwkAYRu/file1aa061dccbab/lesson-example/site/built/introduction.md
+#> output file: /tmp/RtmpqX2OXF/file1dbf1c103015/lesson-example/site/built/introduction.md
 #> 
 #> ::endgroup::
 #> ::group::Commit Markdown Sources
@@ -243,14 +243,14 @@ sandpaper:::ci_deploy(path = res, remote = "sandpaper-local")
 #>   'markdown source builds
 #> 
 #> Auto-generated via `{sandpaper}`
-#> Source  : 126a19a2ece16203872fc076890f8a6ed3632aa0
+#> Source  : e730acfdc8a8f5b169428c9c9350e872e248b8a7
 #> Branch  : main
 #> Author  : carpenter <team@carpentries.org>
-#> Time    : 2026-11-30 14:31:06 +0000
+#> Time    : 2026-12-08 14:35:18 +0000
 #> Message : Initial commit [via `{sandpaper}`]
 #> '
-#> [md-outputs 92a636c] markdown source builds
-#>  13 files changed, 1370 insertions(+)
+#> [md-outputs e58d8ac] markdown source builds
+#>  13 files changed, 1364 insertions(+)
 #>  create mode 100644 CODE_OF_CONDUCT.md
 #>  create mode 100644 LICENSE.md
 #>  create mode 100644 config.yaml
@@ -265,39 +265,39 @@ sandpaper:::ci_deploy(path = res, remote = "sandpaper-local")
 #>  create mode 100644 renv.lock
 #>  create mode 100644 setup.md
 #> Running git remote -v
-#> sandpaper-local  /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279 (fetch)
-#> sandpaper-local  /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279 (push)
+#> sandpaper-local  /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100 (fetch)
+#> sandpaper-local  /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100 (push)
 #> Running git push --force sandpaper-local 'HEAD:md-outputs'
-#> To /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279
-#>    03f3f54..92a636c  HEAD -> md-outputs
+#> To /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100
+#>    e3fae0a..e58d8ac  HEAD -> md-outputs
 #> ::endgroup::
 #> ::group::Create New Branch
 #> Running git checkout --orphan gh-pages
 #> Switched to a new branch 'gh-pages'
 #> Running git rm -rf --quiet .
 #> Running git commit --allow-empty -m 'Initializing gh-pages branch'
-#> [gh-pages (root-commit) 362532c] Initializing gh-pages branch
+#> [gh-pages (root-commit) 2e0e228] Initializing gh-pages branch
 #> Running git push sandpaper-local 'HEAD:gh-pages'
-#> To /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279
+#> To /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100
 #>  * [new branch]      HEAD -> gh-pages
 #> Running git checkout main
-#> Your branch is up to date with 'sandpaper-local/main'.
 #> Switched to branch 'main'
+#> Your branch is up to date with 'sandpaper-local/main'.
 #> ::endgroup::
 #> ::group::Fetch sandpaper-local/gh-pages
 #> Running git remote set-branches sandpaper-local gh-pages
 #> Running git fetch sandpaper-local gh-pages
-#> From /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279
+#> From /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100
 #>  * branch            gh-pages   -> FETCH_HEAD
 #> Running git remote set-branches sandpaper-local '*'
 #> ::endgroup::
 #> ::group::Add worktree for sandpaper-local/gh-pages in site/docs
 #> Running git worktree add --track -B gh-pages \
-#>   /tmp/RtmpwkAYRu/file1aa061dccbab/lesson-example/site/docs \
+#>   /tmp/RtmpqX2OXF/file1dbf1c103015/lesson-example/site/docs \
 #>   sandpaper-local/gh-pages
-#> Preparing worktree (resetting branch 'gh-pages'; was at 362532c)
+#> Preparing worktree (resetting branch 'gh-pages'; was at 2e0e228)
 #> branch 'gh-pages' set up to track 'sandpaper-local/gh-pages'.
-#> HEAD is now at 362532c Initializing gh-pages branch
+#> HEAD is now at 2e0e228 Initializing gh-pages branch
 #> ::endgroup::
 #> ::group::Build Lesson Website
 #> ◉ pandoc found
@@ -774,7 +774,7 @@ sandpaper:::ci_deploy(path = res, remote = "sandpaper-local")
 #> ── Scanning episodes to rebuild ────────────────────────────────────────
 #> ── Creating citation page ──────────────────────────────────────────────
 #> ══ Validating CFF ══════════════════════════════════════════════════════
-#> ✔ /tmp/RtmpwkAYRu/file1aa061dccbab/lesson-example/CITATION.cff is valid.
+#> ✔ /tmp/RtmpqX2OXF/file1dbf1c103015/lesson-example/CITATION.cff is valid.
 #> Writing `instructor/citation.html`
 #> Writing `citation.html`
 #> Writing `instructor/CODE_OF_CONDUCT.html`
@@ -808,28 +808,28 @@ sandpaper:::ci_deploy(path = res, remote = "sandpaper-local")
 #> Writing 'instructor-notes.html'
 #> ── Creating sitemap.xml ────────────────────────────────────────────────
 #> 
-#> Output created: /tmp/RtmpwkAYRu/file1aa061dccbab/lesson-example/site/docs/index.html
+#> Output created: /tmp/RtmpqX2OXF/file1dbf1c103015/lesson-example/site/docs/index.html
 #> ::endgroup::
 #> ::group::Commit Lesson Website
 #> Running git commit --allow-empty -m \
 #>   'site deploy
 #> 
 #> Auto-generated via `{sandpaper}`
-#> Source  : 92a636cd7a510e5d4d5e514f3c8db473eff92083
+#> Source  : e58d8ac9f01de68715cd4b1b296f9aa76dfefd15
 #> Branch  : md-outputs
 #> Author  : GitHub Actions <actions@github.com>
-#> Time    : 2026-11-30 14:31:10 +0000
+#> Time    : 2026-12-08 14:35:22 +0000
 #> Message : markdown source builds
 #> 
 #> Auto-generated via `{sandpaper}`
-#> Source  : 126a19a2ece16203872fc076890f8a6ed3632aa0
+#> Source  : e730acfdc8a8f5b169428c9c9350e872e248b8a7
 #> Branch  : main
 #> Author  : carpenter <team@carpentries.org>
-#> Time    : 2026-11-30 14:31:06 +0000
+#> Time    : 2026-12-08 14:35:18 +0000
 #> Message : Initial commit [via `{sandpaper}`]
 #> '
-#> [gh-pages aa4cc77] site deploy
-#>  246 files changed, 155440 insertions(+)
+#> [gh-pages 597f95a] site deploy
+#>  246 files changed, 155434 insertions(+)
 #>  create mode 100644 .nojekyll
 #>  create mode 100644 404.html
 #>  create mode 100644 CODE_OF_CONDUCT.html
@@ -1077,19 +1077,19 @@ sandpaper:::ci_deploy(path = res, remote = "sandpaper-local")
 #>  create mode 100644 site.webmanifest
 #>  create mode 100644 sitemap.xml
 #> Running git remote -v
-#> sandpaper-local  /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279 (fetch)
-#> sandpaper-local  /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279 (push)
+#> sandpaper-local  /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100 (fetch)
+#> sandpaper-local  /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100 (push)
 #> Running git push --force sandpaper-local 'HEAD:gh-pages'
-#> To /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279
-#>    362532c..aa4cc77  HEAD -> gh-pages
+#> To /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100
+#>    2e0e228..597f95a  HEAD -> gh-pages
 #> ::endgroup::
 #> Running git worktree remove --force \
-#>   /tmp/RtmpwkAYRu/file1aa061dccbab/lesson-example/site/docs
+#>   /tmp/RtmpqX2OXF/file1dbf1c103015/lesson-example/site/docs
 #> Running git worktree remove --force \
-#>   /tmp/RtmpwkAYRu/file1aa061dccbab/lesson-example/site/built
+#>   /tmp/RtmpqX2OXF/file1dbf1c103015/lesson-example/site/built
 tok <- Sys.time()
 cli::cli_alert_info("Elapsed time: {round(tok - tik, 2)} seconds")
-#> ℹ Elapsed time: 16.51 seconds
+#> ℹ Elapsed time: 17.14 seconds
 
 # reporting -----
 # The repository and remote should both have three branches
@@ -1101,12 +1101,12 @@ gert::git_branch_list(repo = res)[c('name', 'commit', 'updated')]
 #> # A tibble: 6 × 3
 #>   name                       commit                  updated            
 #>   <chr>                      <chr>                   <dttm>             
-#> 1 gh-pages                   aa4cc779337148afe96666… 2026-11-30 14:31:22
-#> 2 main                       126a19a2ece16203872fc0… 2026-11-30 14:31:06
-#> 3 md-outputs                 92a636cd7a510e5d4d5e51… 2026-11-30 14:31:10
-#> 4 sandpaper-local/gh-pages   aa4cc779337148afe96666… 2026-11-30 14:31:22
-#> 5 sandpaper-local/main       126a19a2ece16203872fc0… 2026-11-30 14:31:06
-#> 6 sandpaper-local/md-outputs 92a636cd7a510e5d4d5e51… 2026-11-30 14:31:10
+#> 1 gh-pages                   597f95a61a046a32883f06… 2026-12-08 14:35:34
+#> 2 main                       e730acfdc8a8f5b169428c… 2026-12-08 14:35:18
+#> 3 md-outputs                 e58d8ac9f01de68715cd4b… 2026-12-08 14:35:22
+#> 4 sandpaper-local/gh-pages   597f95a61a046a32883f06… 2026-12-08 14:35:34
+#> 5 sandpaper-local/main       e730acfdc8a8f5b169428c… 2026-12-08 14:35:18
+#> 6 sandpaper-local/md-outputs e58d8ac9f01de68715cd4b… 2026-12-08 14:35:22
 
 # An indicator this worked: the first episode should be represented as
 # different files across the branches:
@@ -1120,14 +1120,14 @@ gert::git_stat_files("episodes/introduction.Rmd", repo = rmt)
 #> # A tibble: 1 × 5
 #>   file             created             modified            commits head 
 #> * <chr>            <dttm>              <dttm>                <int> <chr>
-#> 1 episodes/introd… 2026-11-30 14:31:06 2026-11-30 14:31:06       1 126a…
+#> 1 episodes/introd… 2026-12-08 14:35:18 2026-12-08 14:35:18       1 e730…
 cli::cli_h3("rendered markdown")
 #> ── rendered markdown 
 gert::git_stat_files("introduction.md", repo = rmt, ref = "md-outputs")
 #> # A tibble: 1 × 5
 #>   file            created             modified            commits head  
 #> * <chr>           <dttm>              <dttm>                <int> <chr> 
-#> 1 introduction.md 2026-11-30 14:31:10 2026-11-30 14:31:10       1 92a63…
+#> 1 introduction.md 2026-12-08 14:35:22 2026-12-08 14:35:22       1 e58d8…
 cli::cli_h3("html file")
 #> 
 #> ── html file 
@@ -1135,7 +1135,7 @@ gert::git_stat_files("introduction.html", repo = rmt, ref = "gh-pages")
 #> # A tibble: 1 × 5
 #>   file             created             modified            commits head 
 #> * <chr>            <dttm>              <dttm>                <int> <chr>
-#> 1 introduction.ht… 2026-11-30 14:31:22 2026-11-30 14:31:22       1 aa4c…
+#> 1 introduction.ht… 2026-12-08 14:35:34 2026-12-08 14:35:34       1 597f…
 
 # CLEAN -------------------------------------------------------------------
 tik <- Sys.time()
@@ -1143,12 +1143,12 @@ cli::cli_h1("Clean Up")
 #> 
 #> ── Clean Up ────────────────────────────────────────────────────────────
 snd$remove_local_remote(repo = res)
-#> ℹ removing 'sandpaper-local' (/tmp/RtmpwkAYRu/REMOTE-1aa026bb0279)
-#> /tmp/RtmpwkAYRu/REMOTE-1aa026bb0279
+#> ℹ removing 'sandpaper-local' (/tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100)
+#> /tmp/RtmpqX2OXF/REMOTE-1dbf51ed6100
 snd$reset_git_user(res)
 # remove the test fixture and report
 tryCatch(fs::dir_delete(res), error = function() FALSE)
 tok <- Sys.time()
 cli::cli_alert_info("Elapsed time: {round(tok - tik, 2)} seconds")
-#> ℹ Elapsed time: 0.08 seconds
+#> ℹ Elapsed time: 0.1 seconds
 ```

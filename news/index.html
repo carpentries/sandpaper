@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">sandpaper</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.21.2</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.21.3</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -40,6 +40,21 @@
       <small>Source: <a href="https://github.com/carpentries/sandpaper/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="0.21.3" id="sandpaper-0213-2026-12-08">sandpaper 0.21.3 [2026-12-08]<a class="anchor" aria-label="anchor" href="#sandpaper-0213-2026-12-08"></a></h2>
+<div class="section level3">
+<h3 id="improvements-0-21-3">IMPROVEMENTS<a class="anchor" aria-label="anchor" href="#improvements-0-21-3"></a></h3>
+<ul><li>
+<code><a href="https://rstudio.github.io/renv/reference/restore.html" class="external-link">renv::restore</a></code> now provides a <code>retry</code> option, improving robustness of associated sandpaper functions like <code>manage_deps</code>
+</li>
+</ul></div>
+<div class="section level3">
+<h3 id="fixes-0-21-3">FIXES<a class="anchor" aria-label="anchor" href="#fixes-0-21-3"></a></h3>
+<ul><li>Fix the typo in the HPCC workbench overlay customisation env variable, resulting in a silent failure in reading in a user-set repository variable</li>
+<li>Fix <code>get_sources</code> so that file listing on MacOS doesn’t include directories and result in test failures</li>
+<li>Add CODECOV_TOKEN to the test-coverage workflow to allow uploads for protected sources</li>
+</ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.21.2" id="sandpaper-0212-2026-11-16">sandpaper 0.21.2 [2026-11-16]<a class="anchor" aria-label="anchor" href="#sandpaper-0212-2026-11-16"></a></h2>
 <div class="section level3">
