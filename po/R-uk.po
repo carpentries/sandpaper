@@ -144,7 +144,7 @@ msgstr "РЕСУРСИ"
 
 #: utils-translate.R:105
 msgid "LINKS"
-msgstr ""
+msgstr "Посилання"
 
 #: utils-translate.R:106
 msgid "Extract All Images"
@@ -376,7 +376,7 @@ msgstr "Сторінку не знайдено"
 
 #: utils-translate.R:176
 msgid "Acknowledgements and Citations"
-msgstr ""
+msgstr "Подяки та цитування"
 
 #: utils-translate.R:177
 msgid "All Images"
