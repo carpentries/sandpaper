@@ -75,38 +75,38 @@ if (interactive() || Sys.getenv("CI") != "") {
     move_episode("experimental.md", path = tmp)
   }
 }
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 #> ℹ No schedule set, using Rmd files in episodes/ directory.
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
 #> → To remove this message, define your schedule in config.yaml or use `set_episodes()` to generate it.
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
 #> ────────────────────────────────────────────────────────────────────────
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
 #> ℹ To save this configuration, use
 #> 
 #> set_episodes(path = path, order = ep, write = TRUE)
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
-#> ☐ Edit /tmp/RtmpfoloFD/file1e2c3c7c2547/episodes/introduction.Rmd.
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> ☐ Edit /tmp/RtmpZoq3Dd/file1cdd6ceb93fe/episodes/introduction.Rmd.
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
-#> ✔ First episode created in /tmp/RtmpfoloFD/file1e2c3c7c2547/episodes/introduction.Rmd
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> ✔ First episode created in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe/episodes/introduction.Rmd
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
 #> ℹ Using GitHub token for authenticated API request.
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
 #> ℹ Downloading workflows from https://api.github.com/repos/carpentries/workbench-workflows/releases/latest
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
 #> ℹ Workflows up-to-date!
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
 #> ℹ Consent to use package cache provided
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
 #> - The project is out-of-sync -- use `renv::status()` for details.
 #> → Searching for and installing available dependencies
@@ -143,7 +143,7 @@ if (interactive() || Sys.getenv("CI") != "") {
 #> They will be copied into the project library.
 #> 
 #> - Copying packages into the project library ... Done!
-#> - Hydrated 25 packages in 100 milliseconds.
+#> - Hydrated 25 packages in 0.13 seconds.
 #> - The project is out-of-sync -- use `renv::status()` for details.
 #> → Recording changes in lockfile
 #> The following package(s) will be updated in the lockfile:
@@ -179,13 +179,13 @@ if (interactive() || Sys.getenv("CI") != "") {
 #> The version of R recorded in the lockfile will be updated:
 #> - R             [* -> 4.6.2]
 #> 
-#> - Lockfile written to "/tmp/RtmpfoloFD/file1e2c3c7c2547/renv/profiles/lesson-requirements/renv.lock".
-#> ✔ Lesson successfully created in /tmp/RtmpfoloFD/file1e2c3c7c2547
-#> → Creating Lesson in /tmp/RtmpfoloFD/file1e2c3c7c2547...
+#> - Lockfile written to "/tmp/RtmpZoq3Dd/file1cdd6ceb93fe/renv/profiles/lesson-requirements/renv.lock".
+#> ✔ Lesson successfully created in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe
+#> → Creating Lesson in /tmp/RtmpZoq3Dd/file1cdd6ceb93fe...
 
-#> ☐ Edit /tmp/RtmpfoloFD/file1e2c3c7c2547/episodes/getting-started.md.
-#> ☐ Edit /tmp/RtmpfoloFD/file1e2c3c7c2547/episodes/plotting.Rmd.
-#> ☐ Edit /tmp/RtmpfoloFD/file1e2c3c7c2547/episodes/experimental.md.
+#> ☐ Edit /tmp/RtmpZoq3Dd/file1cdd6ceb93fe/episodes/getting-started.md.
+#> ☐ Edit /tmp/RtmpZoq3Dd/file1cdd6ceb93fe/episodes/plotting.Rmd.
+#> ☐ Edit /tmp/RtmpZoq3Dd/file1cdd6ceb93fe/episodes/experimental.md.
 #> episodes:
 #> - introduction.Rmd
 #> - getting-started.md

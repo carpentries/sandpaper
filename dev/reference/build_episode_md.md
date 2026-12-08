@@ -94,9 +94,9 @@ writeLines(txt, fun_file)
 res <- build_episode_md(fun_file, outdir = fun_dir, workdir = fun_dir)
 #> 
 #> 
-#> processing file: /tmp/RtmpfoloFD/file1e2c1b874b8e/episodes/fun.Rmd
+#> processing file: /tmp/RtmpZoq3Dd/file1cdd6b246dc4/episodes/fun.Rmd
 #> 1/1
-#> output file: /tmp/RtmpfoloFD/file1e2c1b874b8e/fun.md
+#> output file: /tmp/RtmpZoq3Dd/file1cdd6b246dc4/fun.md
 #> 
 #> 
 ```
